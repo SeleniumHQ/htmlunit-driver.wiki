@@ -10,7 +10,7 @@ commit and tag:
 
 deploy to maven central:
 
-    mvn clean source:jar deploy
+    mvn clean source:jar javadoc:jar deploy
 
 log into sonatype nexus and deploy the jar - https://oss.sonatype.org/
 
