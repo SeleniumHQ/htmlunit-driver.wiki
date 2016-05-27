@@ -21,3 +21,7 @@ update the pom to the next snapshot version:
 commit the new version and then push and push tags:
 
     git commit -am "bumping to 2.22-SNAPSHOT"; git push; git push --tags
+
+deploy the javadoc to gh-pages:
+
+    mvn scm-publish:publish-scm
