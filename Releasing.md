@@ -2,11 +2,11 @@ update the dependency version of htmlunit.
 
 update the pom version to match htmlunit:
 
-    mvn versions:set -DnewVersion=2.23
+    mvn versions:set -DnewVersion=2.24
 
 commit and tag:
 
-    git commit -am "releasing 2.23"; git tag 2.23;
+    git commit -am "releasing 2.24"; git tag 2.24;
 
 deploy to maven central:
 
@@ -16,12 +16,12 @@ log into sonatype nexus and deploy the jar - https://oss.sonatype.org/
 
 update the pom to the next snapshot version:
 
-    mvn versions:set -DnewVersion=2.24-SNAPSHOT
+    mvn versions:set -DnewVersion=2.25-SNAPSHOT
 
 commit the new version and then push and push tags:
 
-    git commit -am "bumping to 2.24-SNAPSHOT"; git push; git push --tags
+    git commit -am "bumping to 2.25-SNAPSHOT"; git push; git push --tags
 
 deploy the javadoc to gh-pages:
 
-    mvn scm-publish:publish-scm
+    mvn javadoc:javadoc scm-publish:publish-scm
