@@ -25,3 +25,7 @@ commit the new version and then push and push tags:
 deploy the javadoc to gh-pages:
 
     mvn javadoc:javadoc scm-publish:publish-scm
+
+upload `jar-with-dependencies` to [releases](https://github.com/SeleniumHQ/htmlunit-driver/releases).
+
+change the `README.md`
