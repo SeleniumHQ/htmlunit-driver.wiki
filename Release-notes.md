@@ -1,0 +1,4 @@
+Version 2.26:
+
+* Implement alert handling
+* Browser name in capabilities must by "htmlunit", the old way is removed
