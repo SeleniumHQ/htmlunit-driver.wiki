@@ -1,31 +1,33 @@
-update the dependency version of htmlunit.
+1. Update the dependency version of htmlunit.
 
-update the pom version to match htmlunit:
+2. Ppdate the pom version to match htmlunit:
 
-    mvn versions:set -DnewVersion=2.26
+        mvn versions:set -DnewVersion=2.26
 
-commit and tag:
+3. Remove `<repositories>` from `pom.xml`
 
-    git commit -am "releasing 2.26"; git tag 2.26; git push
+4. Commit and tag:
 
-deploy to maven central:
+        git commit -am "releasing 2.26"; git tag 2.26; git push
 
-    mvn deploy
+5. Deploy to maven central:
 
-log into sonatype nexus and deploy the jar - https://oss.sonatype.org/index.html#stagingRepositories
+        mvn deploy
 
-update the pom to the next snapshot version:
+6. Log into sonatype nexus and deploy the jar - https://oss.sonatype.org/index.html#stagingRepositories
 
-    mvn versions:set -DnewVersion=2.27-SNAPSHOT
+7. Update the pom to the next snapshot version:
 
-commit the new version and then push and push tags:
+        mvn versions:set -DnewVersion=2.27-SNAPSHOT
 
-    git commit -am "bumping to 2.27-SNAPSHOT"; git push
+8. Commit the new version and then push and push tags:
 
-deploy the javadoc to gh-pages:
+        git commit -am "bumping to 2.27-SNAPSHOT"; git push
 
-    mvn javadoc:javadoc scm-publish:publish-scm
+9. Deploy the javadoc to gh-pages:
 
-upload `jar-with-dependencies` to [releases](https://github.com/SeleniumHQ/htmlunit-driver/releases).
+        mvn javadoc:javadoc scm-publish:publish-scm
 
-change the `README.md`
+10. Upload `jar-with-dependencies` to [releases](https://github.com/SeleniumHQ/htmlunit-driver/releases).
+
+11. Change the `README.md`
