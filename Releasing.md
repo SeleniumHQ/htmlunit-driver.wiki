@@ -28,7 +28,11 @@
 
         git config --global commit.gpgsign false
 
-9. Upload `jar-with-dependencies` to [releases](https://github.com/SeleniumHQ/htmlunit-driver/releases).
+9. Run
+
+        mvn assembly:single
+
+   and upload `htmlunit-driver-x.y-with-dependencies.jar` to [releases](https://github.com/SeleniumHQ/htmlunit-driver/releases).
 
 10. Commit the new version and then push and push tags:
 
