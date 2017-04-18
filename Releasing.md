@@ -30,7 +30,7 @@
 
 9. Run
 
-        mvn assembly:single
+        mvn compile assembly:single
 
    and upload `htmlunit-driver-x.y-with-dependencies.jar` to [releases](https://github.com/SeleniumHQ/htmlunit-driver/releases).
 
