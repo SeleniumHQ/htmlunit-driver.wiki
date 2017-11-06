@@ -1,6 +1,6 @@
 1. Update the dependency version of htmlunit.
 
-2. Ppdate the pom version to match htmlunit:
+2. Update the pom version to match htmlunit:
 
         mvn versions:set -DnewVersion=2.28
 
