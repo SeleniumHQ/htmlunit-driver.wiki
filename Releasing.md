@@ -4,11 +4,7 @@
 
         mvn versions:set -DnewVersion=2.28
 
-3. Remove `<repositories>` from `pom.xml`
-
-4. Commit and tag:
-
-        git commit -am "releasing 2.28"; git tag 2.28; git push
+4. Commit&Push the changes
 
 5. Deploy to maven central (`clean` is a must to avoid Eclipse/maven conflicts):
 
@@ -24,11 +20,18 @@
 
         git config --global commit.gpgsign false
 
-8. Run
+8. Create version on github
+   open https://github.com/SeleniumHQ/htmlunit-driver/releases and click 'Draft a new release'
+   fill the release number and use the same as title
+   write some notes about the changes done for this release
 
-        mvn compile assembly:single
+   add the files
+   * htmlunit-driver-2.xx.x-jar-with-dependencies.jar and
+   * htmlunit-driver-2.28.5.jar
 
-   and upload `htmlunit-driver-x.y-with-dependencies.jar` to [releases](https://github.com/SeleniumHQ/htmlunit-driver/releases).
+   Publish the release (guthub will create a tag for you in the background)
+
+
 
 9. Update the pom to the next snapshot version:
 
