@@ -10,7 +10,8 @@
 
         mvn clean deploy
 
-6. Log into sonatype nexus and deploy the jar - https://oss.sonatype.org/index.html#stagingRepositories
+6. Log into sonatype nexus - https://oss.sonatype.org/index.html#stagingRepositories
+   close and releae the package
 
 7. Deploy the javadoc to gh-pages:
 
