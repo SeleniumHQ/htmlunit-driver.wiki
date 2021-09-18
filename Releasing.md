@@ -30,7 +30,7 @@
    * htmlunit-driver-2.xx.x-jar-with-dependencies.jar and
    * htmlunit-driver-2.28.5.jar
 
-   Publish the release (guthub will create a tag for you in the background)
+   Publish the release (github will create a tag for you in the background)
 
 
 
